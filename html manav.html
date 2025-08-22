@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - Gyankamao (Template)</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,system-ui,Arial; min-height:100vh; display:flex; align-items:center; justify-content:center; background:linear-gradient(180deg,#f7fbff,#ffffff); color:#0b2545;}
+    .wrap{width:960px; max-width:95%; display:grid; grid-template-columns:1fr 420px; gap:24px; align-items:center;}
+    .left{padding:28px;}
+    .brand{display:flex;gap:12px;align-items:center;margin-bottom:18px;}
+    .logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,#0ea5a4,#5eead4);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
+    h1{font-size:26px;color:#032b5c;margin-bottom:10px}
+    p.muted{color:#64748b;margin-bottom:20px}
+    .card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.06)}
+    form{display:flex;flex-direction:column;gap:12px}
+    input{padding:12px;border-radius:8px;border:1px solid #e6eefc;font-size:15px}
+    .row{display:flex;gap:8px}
+    .btn{padding:12px 14px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:#0b6eeb;color:#fff}
+    .btn-ghost{background:transparent;border:1px solid #c7d2fe;color:#0b6eeb}
+    .aside{display:flex;flex-direction:column;gap:12px;padding:24px;border-radius:12px}
+    .founder{display:flex;gap:12px;align-items:center}
+    .founder img{width:80px;height:80px;border-radius:10px;object-fit:cover}
+    a.small{font-size:13px;color:#0b6eeb}
+    @media (max-width:920px){ .wrap{grid-template-columns:1fr} .aside{order:-1} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="left">
+      <div class="brand">
+        <div class="logo">Gk</div>
+        <div>
+          <div style="font-weight:800">Gyankamao</div>
+          <div style="font-size:13px;color:#64748b">Knowledge • Skills • Growth</div>
+        </div>
+      </div>
+
+      <h1>Welcome back — Login to continue</h1>
+      <p class="muted">Apni progres, courses aur notes access karne ke liye login karein.</p>
+
+      <div class="card">
+        <form onsubmit="event.preventDefault(); fakeLogin()">
+          <label class="muted">Email</label>
+          <input type="email" id="email" placeholder="name@example.com" required>
+          <label class="muted">Password</label>
+          <input type="password" id="password" placeholder="Password" required>
+          <div class="row">
+            <button class="btn btn-primary" type="submit">Login</button>
+            <button class="btn btn-ghost" type="button" onclick="location.href='index.html'">Back to Home</button>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px">
+            <label style="font-size:13px"><input type="checkbox"> Remember me</label>
+            <a class="small" href="#">Forgot?</a>
+          </div>
+        </form>
+      </div>
+
+      <p style="margin-top:12px;font-size:14px">Naya user? <a href="index.html" class="small">Sign up</a></p>
+    </div>
+
+    <aside class="aside card">
+      <div style="font-weight:800">Founder</div>
+      <div class="founder">
+        <img src="https://via.placeholder.com/200x200.png?text=Manav+Sidar" alt="Manav Sidar">
+        <div>
+          <div style="font-weight:800">Manav Sidar</div>
+          <div style="font-size:13px;color:#64748b">Founder & Educator</div>
+        </div>
+      </div>
+
+      <hr style="border:none;border-top:1px solid #f1f7ff;margin:10px 0">
+
+      <div>
+        <strong>Quick benefits</strong>
+        <ul style="margin-top:8px;color:#475569">
+          <li>Progress tracking</li>
+          <li>Exclusive downloads</li>
+          <li>Community access</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+<script>
+function fakeLogin(){
+  const e = document.getElementById('email').value;
+  alert('Logged in as ' + e + ' (demo). Redirecting to dashboard.');
+  location.href = 'dashboard.html';
+}
+</script>
+</body>
+</html>
